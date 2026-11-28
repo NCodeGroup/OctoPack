@@ -1,3 +1,6 @@
+> **This repository is no longer maintained and has been archived.**
+> It is kept read-only for reference. Issues and pull requests are no longer accepted.
+
 ## Unofficial OctoPack
 
 This is an unofficial NuGet package of OctoPack from Octopus Deploy. This package was created to provide updates to OctoPack in a separate package because it seems that Octopus Deploy is no longer accepting pull requests and has ceased making updates to the official package.
